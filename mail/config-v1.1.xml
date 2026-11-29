@@ -44,12 +44,5 @@
      <username>%EMAILADDRESS%</username>
      <authentication>password-cleartext</authentication>
    </outgoingServer>
-   <outgoingServer type="smtp">
-     <hostname>mail.unmail.uk</hostname>
-     <port>25</port>
-     <socketType>plain</socketType>
-     <username>%EMAILADDRESS%</username>
-     <authentication>password-cleartext</authentication>
-   </outgoingServer>
  </emailProvider>
 </clientConfig>
