@@ -1,37 +1,37 @@
 <clientConfig version="1.1">
- <emailProvider id="mailbig.net">
-   <domain>tomato.me.uk</domain>
+ <emailProvider id="directadmin.com">
+   <domain>unmail.uk</domain>
    <displayName>%EMAILADDRESS%</displayName>
    <incomingServer type="imap">
-     <hostname>m-imap.easymailcontrol.com</hostname>
+     <hostname>mail.unmail.uk</hostname>
      <port>993</port>
      <socketType>SSL</socketType>
      <username>%EMAILADDRESS%</username>
      <authentication>password-cleartext</authentication>
    </incomingServer>
    <incomingServer type="imap">
-     <hostname>m-imap.easymailcontrol.com</hostname>
+     <hostname>mail.unmail.uk</hostname>
      <port>143</port>
      <socketType>STARTTLS</socketType>
      <username>%EMAILADDRESS%</username>
      <authentication>password-cleartext</authentication>
    </incomingServer>
    <incomingServer type="pop3">
-     <hostname>m-pop.easymailcontrol.com</hostname>
+     <hostname>mail.unmail.uk</hostname>
      <port>995</port>
      <socketType>SSL</socketType>
      <username>%EMAILADDRESS%</username>
      <authentication>password-cleartext</authentication>
    </incomingServer>
    <incomingServer type="pop3">
-     <hostname>m-pop.easymailcontrol.com</hostname>
+     <hostname>mail.unmail.uk</hostname>
      <port>110</port>
      <socketType>STARTTLS</socketType>
      <username>%EMAILADDRESS%</username>
      <authentication>password-cleartext</authentication>
    </incomingServer>
    <outgoingServer type="smtp">
-     <hostname>m-smtp.easymailcontrol.com</hostname>
+     <hostname>mail.unmail.uk</hostname>
      <port>587</port>
      <socketType>STARTTLS</socketType>
      <username>%EMAILADDRESS%</username>
